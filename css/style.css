@@ -1,0 +1,50 @@
+.container {
+  box-sizing: border-box;
+  margin: auto;
+  padding: 50px;
+}
+
+.ellipse-item {
+  animation-name: color-mixing;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes color-mixing {
+
+  75% {
+    fill: aqua;
+  }
+
+  100% {
+    fill: rgb(231, 60, 111);
+    stroke: aquamarine;
+  }
+
+}
+
+.ellipse {
+  animation-name: scale-mixing;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes scale-mixing {
+  0% {
+    transform: translateX(0);
+  }
+
+  25% {
+    scale: 0.5;
+  }
+
+  50% {
+    scale: 2;
+  }
+
+  100% {
+    rotate: 180deg;
+    transform: translateY(-200px);
+  }
+
+}
